@@ -1,0 +1,20 @@
+#include <iostream>
+
+using namespace std;
+
+int main(){ // ен улкен санды табу ушин
+    int n;
+    cin >>n;
+    int a[n];
+    for (int i = 0; i < n; i++){
+        cin >> a[i];     
+}
+    int t = a[0];
+    for (int i = 0; i < n; i++){
+        if (a[i]>t){
+            t=a[i];
+        }
+    }
+    cout << t << endl;
+    return 0;
+}
